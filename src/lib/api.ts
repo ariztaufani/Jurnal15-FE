@@ -1,7 +1,7 @@
 import { authStorage } from './auth-storage';
 
 // TODO: TP Soal 6 Bagian A - baca alamat API dari environment variable Vite
-const API_URL = 'http://localhost:3001';
+const API_URL = import.meta.env.VITE_API_URL ?? 'http://localhost:3001';
 
 export class ApiError extends Error {
   status: number;
